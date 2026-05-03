@@ -1,0 +1,13 @@
+* Support all output streams
+* HideMorePrompt in interface
+* Console capabilities and writeback to _memory in interface
+* Fix uncomplete opcodes
+* zork285 bugs
+
+VAR_EraseLine
+VAR_GetCursor
+VAR_OutputStream
+VAR_InputStream
+VAR_SoundEffect
+EXT_SetFont
+VAR_Read, timed input
